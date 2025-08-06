@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #1e1e2f;
+  color: white;
+}
+
+input, button, textarea {
+  padding: 10px;
+  margin: 5px;
+  width: 90%;
+  max-width: 400px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #9b59b6;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #8e44ad;
+}
+
+.hidden {
+  display: none;
+}
+
+#questions-container, #quiz-questions {
+  text-align: left;
+  margin: 20px auto;
+  max-width: 500px;
+}
+a {
+  color: #bb86fc;
+  cursor: pointer;
+  text-decoration: underline;
+}

@@ -1,0 +1,133 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1a0033, #330066, #4d0073);
+  background-size: 400% 400%;
+  animation: bgAnimation 20s ease infinite;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Animated Background */
+@keyframes bgAnimation {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Header Section */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #0d001a;
+  box-shadow: 0 0 50px #cc00ff;
+}
+
+.glow {
+  font-size: 3rem;
+  color: #cc00ff;
+  text-shadow: 0 0 10px #cc00ff, 0 0 20px #cc00ff, 0 0 40px #ff33ff;
+}
+
+.tagline {
+  font-style: italic;
+  color: #ddd;
+  margin-top: 10px;
+}
+
+/* Sections */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #e600ff;
+  text-shadow: 0 0 10px #e600ff, 0 0 25px #ff66ff;
+  margin-bottom: 30px;
+}
+
+/* Profile Image */
+img {
+  max-width: 200px;
+  border-radius: 12px;
+  margin: 20px 0;
+  border: 3px solid #e600ff;
+  box-shadow: 0 0 20px #ff66ff;
+}
+
+/* Skills List */
+ul {
+  list-style: none;
+  padding: 0;
+  display: inline-block;
+  text-align: left;
+}
+
+ul li {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 10px 20px;
+  margin: 8px;
+  border-left: 5px solid #cc00ff;
+  box-shadow: 0 0 10px #cc00ff;
+}
+
+/* Project Section */
+.project {
+  margin: 30px 0;
+}
+
+.project img {
+  width: 90%;
+  max-width: 500px;
+  border: 2px solid #cc00ff;
+  border-radius: 8px;
+  box-shadow: 0 0 25px #ff66ff;
+  margin-top: 10px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 10px 25px;
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #000;
+  background-color: #ff66ff;
+  text-decoration: none;
+  border-radius: 30px;
+  box-shadow: 0 0 15px #ff66ff, 0 0 30px #cc00ff;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e600ff;
+  box-shadow: 0 0 25px #ff66ff, 0 0 40px #ff99ff;
+  transform: scale(1.05);
+}
+
+/* Contact Links */
+a {
+  color: #ff66ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-shadow: 0 0 10px #ff66ff;
+}
+
+/* Footer */
+footer {
+  background-color: #0d001a;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #330033;
+}

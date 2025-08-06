@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Maker with Auth</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🔐 Online Quiz Maker</h1>
+
+  <!-- LOGIN -->
+  <section id="login-section">
+    <h2>Login</h2>
+    <input id="login-username" placeholder="Username" /><br />
+    <input id="login-password" type="password" placeholder="Password" /><br />
+    <button onclick="login()">Login</button><br />
+    <p>Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+  </section>
+
+  <!-- REGISTER -->
+  <section id="register-section" class="hidden">
+    <h2>Register</h2>
+    <input id="register-username" placeholder="Username" /><br />
+    <input id="register-password" type="password" placeholder="Password" /><br />
+    <button onclick="register()">Register</button><br />
+    <p>Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+  </section>
+
+  <!-- LOGGED IN HOME -->
+  <section id="home" class="hidden">
+    <p>Welcome, <span id="user-name"></span>!</p>
+    <button onclick="showCreate()">Create Quiz</button>
+    <button onclick="showList()">Take Quiz</button>
+    <button onclick="logout()">Logout</button>
+  </section>
+
+  <!-- CREATE QUIZ -->
+  <section id="create-section" class="hidden">
+    <h2>Create Quiz</h2>
+    <input id="quiz-title" placeholder="Quiz Title" /><br />
+    <div id="questions-container"></div>
+    <button onclick="addQuestion()">Add Question</button><br />
+    <button onclick="saveQuiz()">Save Quiz</button>
+    <button onclick="goHome()">Back</button>
+  </section>
+
+  <!-- QUIZ LIST -->
+  <section id="list-section" class="hidden">
+    <h2>Available Quizzes</h2>
+    <ul id="quiz-list"></ul>
+    <button onclick="goHome()">Back</button>
+  </section>
+
+  <!-- TAKE QUIZ -->
+  <section id="quiz-section" class="hidden">
+    <h2 id="quiz-title-display"></h2>
+    <div id="quiz-questions"></div>
+    <button onclick="submitQuiz()">Submit</button>
+  </section>
+
+  <!-- RESULT -->
+  <section id="result-section" class="hidden">
+    <h2>Result</h2>
+    <p id="result-score"></p>
+    <button onclick="goHome()">Back to Home</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
